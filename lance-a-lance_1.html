@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lance a Lance</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: 'Trebuchet MS', Verdana, sans-serif;
+    background: #1e1c1a; color: #ede8e0; padding: 40px 16px;
+  }
+  header { text-align: center; margin-bottom: 40px; }
+  header h1 { font-size: 2.3rem; margin: 0; color: #e8c15a; }
+  header p { color: #b0a89a; margin-top: 8px; }
+  main { max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+  .post {
+    background: #2a2724; border: 1px solid #3c3833; border-radius: 12px;
+    padding: 24px; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  }
+  .post h2 { margin-top: 0; color: #e8c15a; }
+  .post p { line-height: 1.6; color: #d1c9bc; }
+  .tag {
+    display: inline-block; background: #4a4640; color: #e8c15a;
+    font-size: 0.75rem; font-weight: bold; padding: 4px 10px;
+    border-radius: 999px; margin-bottom: 12px;
+    border: 1px solid #e8c15a;
+  }
+  .reacoes { display: flex; gap: 12px; margin-top: 16px; }
+  button {
+    display: flex; align-items: center; gap: 8px;
+    background: #3c3833; color: #ede8e0; border: 1px solid #4a4640;
+    border-radius: 10px; padding: 8px 14px; font-size: 1rem; cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  button:hover { background: #4a4640; transform: translateY(-2px); }
+  button:active { transform: scale(0.95); }
+  button span { font-weight: bold; color: #e8c15a; }
+  footer { text-align: center; margin-top: 48px; color: #8a8378; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>♟️ Lance a Lance</h1>
+    <p>Estratégias, aberturas e análises para quem gosta de pensar 3 jogadas à frente</p>
+  </header>
+  <main>
+    <article class="post">
+      <span class="tag">ABERTURA</span>
+      <h2>Defesa Benoni: quando entregar espaço vale a pena</h2>
+      <p>Ao aceitar uma estrutura de peões assimétrica, as pretas ganham contrajogo dinâmico nas colunas abertas, mesmo cedendo espaço no centro.</p>
+      <div class="reacoes">
+        <button>♟️<span>0</span></button>
+        <button>🧠<span>0</span></button>
+        <button>👑<span>0</span></button>
+      </div>
+    </article>
+    <article class="post">
+      <span class="tag">TÁTICA</span>
+      <h2>Garfos, cravadas e espetos: os fundamentos da tática</h2>
+      <p>Três motivos táticos que aparecem em praticamente toda partida e que, uma vez dominados, mudam completamente sua leitura do tabuleiro.</p>
+      <div class="reacoes">
+        <button>♟️<span>0</span></button>
+        <button>🧠<span>0</span></button>
+        <button>👑<span>0</span></button>
+      </div>
+    </article>
+    <article class="post">
+      <span class="tag">FINAL DE JOGO</span>
+      <h2>Rei e peão contra rei: o final mais importante de aprender</h2>
+      <p>Antes de estudar aberturas complexas, dominar esse final simples ensina os princípios de oposição e conversão de vantagem.</p>
+      <div class="reacoes">
+        <button>♟️<span>0</span></button>
+        <button>🧠<span>0</span></button>
+        <button>👑<span>0</span></button>
+      </div>
+    </article>
+  </main>
+  <footer>Feito para quem já perdeu a noção do tempo analisando uma posição.</footer>
+<script>
+  const botoes = document.querySelectorAll("button");
+  botoes.forEach(function (botao) {
+    botao.addEventListener("click", botaoClicado);
+    function botaoClicado() {
+      let contador = botao.querySelector("span");
+      contador.textContent++;
+    }
+  });
+</script>
+</body>
+</html>
